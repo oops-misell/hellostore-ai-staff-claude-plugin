@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hellostore-ai-staff": {
+      "type": "http",
+      "url": "https://ai.hellostoreai.com/mcp"
+    }
+  }
+}

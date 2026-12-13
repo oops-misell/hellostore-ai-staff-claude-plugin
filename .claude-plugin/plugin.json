@@ -1,0 +1,13 @@
+{
+  "name": "hellostore-ai-staff",
+  "displayName": "Hellostore AI Staff",
+  "version": "0.1.0",
+  "description": "Ask how your Shopify store is doing: AI Staff reports, open inquiries and service settings, with changes only after you approve a preview.",
+  "author": {
+    "name": "Oops Co., Ltd.",
+    "url": "https://hellostoreai.com"
+  },
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://ai.hellostoreai.com/privacy?lang=en"
+}
